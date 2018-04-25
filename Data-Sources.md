@@ -19,4 +19,3 @@ Below is a list of useful data sources
 * http://geojson.xyz/
 * https://energydata.info/dataset
 * https://mapzen.com/data/borders/
-*
