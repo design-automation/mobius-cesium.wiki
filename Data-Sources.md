@@ -13,6 +13,7 @@ Below is a list of useful data sources
 *https://data.gov.sg/ (Singapore)
 *https://data.gov.au/ (Australia)
 *https://opendata.cityofnewyork.us/ (US-New York)
+
 # Geojson Global Data Sources
 
 * https://geojson-maps.ash.ms/
