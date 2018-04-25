@@ -9,10 +9,9 @@ Below is a list of useful data sources
 * http://www.naturalearthdata.com/
 
 #Country-Specific Data
-
-*https://data.gov.sg/ (Singapore)
-*https://data.gov.au/ (Australia)
-*https://opendata.cityofnewyork.us/ (US-New York)
+* https://data.gov.sg/ (Singapore)
+* https://data.gov.au/ (Australia)
+* https://opendata.cityofnewyork.us/ (US-New York)
 
 # Geojson Global Data Sources
 
